@@ -32,7 +32,7 @@ Abbreviation should be treated like words: `afpServer`, `restApi`, `BaseXmlParse
 They're like this: `MY_MACRO_THAT_SCARES_SMALL_CHILDREN`.
 
 ### Spaces vs. Tabs
-Use only spaces, and indent 4 spaces at a time.
+Use only spaces, and indent 2 spaces at a time.
 
 ### Pointer and Reference Expressions
 No spaces around period and arrow. 
