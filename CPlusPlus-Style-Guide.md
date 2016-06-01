@@ -10,7 +10,7 @@ Type names start with a capital letter and have a capital letter for each new wo
 
 #### Variable Names
 Variable names start with a lowercase letter and have a capital letter for each new word, with no underscores: For instance: `myExcitingLocalVariable`, 
-Private class members should end with underscore suffix: `myExcitingMemberVariable_`.
+There is not special rule for private class members: `myExcitingMemberVariable`.
 
 ### Constant Names
 Constant names start with a capital letter and have a capital letter for each new word, with no underscores: `DaysInAWeek`.
